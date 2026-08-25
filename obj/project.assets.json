@@ -51,11 +51,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\Users\\2024102020074\\source\\repos\\AppWebIuri\\AppWebIuri.csproj",
+      "projectUniqueName": "C:\\Users\\2024102020074\\Documents\\GitHub\\-AppWebIuri\\AppWebIuri.csproj",
       "projectName": "AppWebIuri",
-      "projectPath": "C:\\Users\\2024102020074\\source\\repos\\AppWebIuri\\AppWebIuri.csproj",
+      "projectPath": "C:\\Users\\2024102020074\\Documents\\GitHub\\-AppWebIuri\\AppWebIuri.csproj",
       "packagesPath": "C:\\Users\\2024102020074\\.nuget\\packages\\",
-      "outputPath": "C:\\Users\\2024102020074\\source\\repos\\AppWebIuri\\obj\\",
+      "outputPath": "C:\\Users\\2024102020074\\Documents\\GitHub\\-AppWebIuri\\obj\\",
       "projectStyle": "PackageReference",
       "fallbackFolders": [
         "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
