@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "90b/6+NV8ws=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\2024102020074\\source\\repos\\AppWebIuri\\AppWebIuri.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\2024102020074\\.nuget\\packages\\microsoft.aspnetcore.app.internal.assets\\10.0.7\\microsoft.aspnetcore.app.internal.assets.10.0.7.nupkg.sha512"
+  ],
+  "logs": []
+}
