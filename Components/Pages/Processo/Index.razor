@@ -1,6 +1,9 @@
 ﻿@page "/processos"
+@using AppWebIuri.DAO
+@inject ProcessoDAO ProcessoDAO
 
-<PageTitle> Processos - Sistemas de Controle de Processos</PageTitle>
+<PageTitle>Processos - Sistema de Controle de Processos</PageTitle>
+
 <div class="d-flex justify-content-between align-items-center mb-4">
     <div>
         <h2>Consulta de Processos</h2>
@@ -21,15 +24,27 @@
                 </tr>
             </thead>
             <tbody>
-                <tr>
-                    <td>1</td>
-                    <td>R0 - 12354</td>
-                    <td>João Teixeira</td>
-                    <td>Solicitação de Ligação de Água</td>
-                    <td>Aberto</td>
-                    <td></td>
-                </tr>
+                @foreach (var processo in processos)
+                {
+                    <tr>
+                        <td>@processo.Id</td>
+                        <td>@processo.Numero</td>
+                        <td>@processo.Interessado</td>
+                        <td>@processo.Assunto</td>
+                        <td>@processo.Situacao</td>
+                        <td></td>
+                    </tr>
+                }
             </tbody>
         </table>
     </div>
 </div>
+
+@code {
+    private List<AppWebIuri.Model.Processo> processos = new();
+
+    protected override void OnInitialized()
+    {
+        processos = ProcessoDAO.Listar();
+    }
+}
