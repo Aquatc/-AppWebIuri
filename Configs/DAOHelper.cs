@@ -25,6 +25,13 @@ namespace AppWebIuri.Configs
                 value = reader.GetDateTime(column_name);
             return value;
         }
+        public static DateOnly? GetDateOnly(MySqlDataReader reader, string column_name)
+        {
+            DateOnly? value = null;
+            if (!reader.IsDBNull(reader.GetOrdinal(column_name)))
+                value = DateOnly.FromDateTime(reader.GetDateTime(column_name));
+            return value;
+        }
         public static bool IsNull(MySqlDataReader reader, string column_name)
         {
             return reader.IsDBNull(reader.GetOrdinal(column_name));
